@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premium architectural and cabinet hardware manufacturer and exporter. OEM solutions for global markets." />
+  <title>Apex Hardware Co. — Premium Architectural Hardware Exports</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+</head>
+<body>
+
+  <!-- ========== STICKY NAVBAR ========== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <div class="logo-mark">
+          <span class="logo-letter">A</span>
+        </div>
+        <div class="logo-text-group">
+          <span class="logo-name">APEX HARDWARE</span>
+          <span class="logo-tagline">PREMIUM EXPORTS</span>
+        </div>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="/" class="nav-link active">HOME</a>
+        <div class="nav-dropdown">
+          <a href="/collections.html" class="nav-link">COLLECTIONS <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="/collections.html#cabinet-handles">Cabinet Handles</a>
+            <a href="/collections.html#door-lever-handles">Door Lever Handles</a>
+            <a href="/collections.html#appliance-pulls">Appliance Pulls</a>
+            <a href="/collections.html#knobs">Knobs</a>
+            <a href="/collections.html#hinges">Hinges</a>
+          </div>
+        </div>
+        <a href="/about.html" class="nav-link">ABOUT US</a>
+        <div class="nav-dropdown">
+          <a href="/capabilities.html" class="nav-link">CAPABILITIES <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="/capabilities.html#custom">Custom Manufacturing</a>
+            <a href="/capabilities.html#oem">OEM Solutions</a>
+            <a href="/capabilities.html#quality">Quality Testing</a>
+          </div>
+        </div>
+        <a href="/certificates.html" class="nav-link">CERTIFICATES</a>
+        <a href="/contact.html" class="nav-link">CONTACT US</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-btn" id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO SLIDER ========== -->
+  <section class="hero-slider" id="hero">
+    <div class="slides-container" id="slidesContainer">
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <div class="slide-text-panel" style="background-color:#9CB0A4;">
+          <div class="slide-text-inner">
+            <span class="slide-number">01</span>
+            <p class="slide-category">CABINET HARDWARE</p>
+            <h2 class="slide-title">Precision-Crafted<br/>Cabinet Handles</h2>
+            <a href="/collections.html" class="slide-btn">EXPLORE COLLECTION</a>
+          </div>
+        </div>
+        <div class="slide-image-panel">
+          <img src="/images/cat-handles.png" alt="Cabinet Handles" />
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="slide">
+        <div class="slide-text-panel" style="background-color:#A8B5B0;">
+          <div class="slide-text-inner">
+            <span class="slide-number">02</span>
+            <p class="slide-category">DOOR HARDWARE</p>
+            <h2 class="slide-title">Premium Door<br/>Lever Handles</h2>
+            <a href="#categories" class="slide-btn">EXPLORE COLLECTION</a>
+          </div>
+        </div>
+        <div class="slide-image-panel">
+          <img src="/images/cat-knobs.png" alt="Door Hardware" />
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="slide">
+        <div class="slide-text-panel" style="background-color:#8CA09A;">
+          <div class="slide-text-inner">
+            <span class="slide-number">03</span>
+            <p class="slide-category">ARCHITECTURAL FITTINGS</p>
+            <h2 class="slide-title">Modern Hinges<br/>&amp; Fittings</h2>
+            <a href="#categories" class="slide-btn">EXPLORE COLLECTION</a>
+          </div>
+        </div>
+        <div class="slide-image-panel">
+          <img src="/images/cat-hinges.png" alt="Hinges and Fittings" />
+        </div>
+      </div>
+    </div>
+    <!-- Slider Controls -->
+    <button class="slider-arrow slider-prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-arrow slider-next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+    <div class="slider-dots" id="sliderDots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+    </div>
+  </section>
+
+  <!-- ========== CATEGORY TILES ========== -->
+  <section class="section categories" id="categories">
+    <div class="container">
+      <div class="cat-tile-grid">
+        <div class="cat-tile cat-tile-tall">
+          <img src="/images/cat-handles.png" alt="Cabinet Handles" loading="lazy" />
+          <div class="cat-tile-overlay">
+            <h3>CABINET HANDLES</h3>
+            <a href="/collections.html#cabinet-handles" class="tile-link">VIEW MORE <i class="fas fa-long-arrow-alt-right"></i></a>
+          </div>
+        </div>
+        <div class="cat-tile-stack">
+          <div class="cat-tile">
+            <img src="/images/cat-knobs.png" alt="Door Lever Handles" loading="lazy" />
+            <div class="cat-tile-overlay">
+              <h3>DOOR LEVER HANDLES</h3>
+              <a href="/collections.html#door-lever-handles" class="tile-link">VIEW MORE <i class="fas fa-long-arrow-alt-right"></i></a>
+            </div>
+          </div>
+          <div class="cat-tile">
+            <img src="/images/cat-locks.png" alt="Appliance Pulls" loading="lazy" />
+            <div class="cat-tile-overlay">
+              <h3>APPLIANCE PULLS</h3>
+              <a href="/collections.html#appliance-pulls" class="tile-link">VIEW MORE <i class="fas fa-long-arrow-alt-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED PRODUCTS ========== -->
+  <section class="section products" id="products">
+    <div class="container">
+      <h2 class="section-title centered">FEATURED PRODUCTS</h2>
+      <div class="product-tabs">
+        <button class="product-tab active" data-tab="bestseller">BEST SELLERS</button>
+        <button class="product-tab" data-tab="featured">FEATURED</button>
+        <button class="product-tab" data-tab="newarrivals">NEW ARRIVALS</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <!-- Products injected via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROMO / ELEGANCE SECTION ========== -->
+  <section class="section promo" id="about">
+    <div class="container">
+      <div class="promo-grid">
+        <div class="promo-large-img">
+          <img src="/images/about-factory.png" alt="Premium Hardware Manufacturing" loading="lazy" />
+          <div class="promo-img-caption">
+            <p class="caption-category">CRAFTSMANSHIP</p>
+            <h3>State-of-the-Art Manufacturing</h3>
+            <a href="#" class="tile-link">VIEW MORE <i class="fas fa-long-arrow-alt-right"></i></a>
+          </div>
+        </div>
+        <div class="promo-content">
+          <div class="promo-text-block">
+            <h2 class="promo-heading">Elevate Your Spaces with Premium Hardware</h2>
+            <p class="promo-desc">With decades of expertise in precision hardware engineering, we bring you a curated selection of architectural fittings that blend form and function. Every piece is crafted to meet international quality benchmarks, ensuring durability and design excellence for residential and commercial projects worldwide.</p>
+            <a href="#services" class="promo-btn">KNOW MORE</a>
+          </div>
+          <div class="promo-small-images">
+            <div class="promo-small-img">
+              <img src="/images/cat-hinges.png" alt="Precision Hinges" loading="lazy" />
+            </div>
+            <div class="promo-small-img">
+              <img src="/images/cat-locks.png" alt="Premium Locks" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OUR BEST SERVICE ========== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <h2 class="section-title centered">OUR BEST SERVICE</h2>
+      <p class="section-subtitle centered">Premium Kitchen and Door Hardware Solutions</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon-circle">
+            <i class="fas fa-cogs"></i>
+          </div>
+          <h3>Custom Solutions</h3>
+          <p>Bespoke manufacturing capabilities tailored to your unique project specifications, finishes, and dimensions.</p>
+          <a href="#" class="service-link">VIEW MORE <i class="fas fa-long-arrow-alt-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-circle">
+            <i class="fas fa-industry"></i>
+          </div>
+          <h3>OEM Solutions</h3>
+          <p>White-label manufacturing with your branding and packaging. Complete product development from concept to delivery.</p>
+          <a href="#" class="service-link">VIEW MORE <i class="fas fa-long-arrow-alt-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-circle">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3>Commercial Projects</h3>
+          <p>Large-scale hardware supply for commercial developments, hotels, and residential complexes with dedicated project management.</p>
+          <a href="#" class="service-link">VIEW MORE <i class="fas fa-long-arrow-alt-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section class="section trust" id="trust">
+    <div class="container">
+      <h2 class="section-title centered">QUALITY CERTIFICATIONS</h2>
+      <p class="section-subtitle centered">Meeting global standards of excellence</p>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-icon"><i class="fas fa-award"></i></div>
+          <h4>ISO 9001:2015</h4>
+          <p>Quality Management System</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><i class="fas fa-leaf"></i></div>
+          <h4>ISO 14001</h4>
+          <p>Environmental Management</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><i class="fas fa-shield-alt"></i></div>
+          <h4>RoHS Compliant</h4>
+          <p>Hazardous Substance Free</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><i class="fas fa-globe-americas"></i></div>
+          <h4>CE Certified</h4>
+          <p>European Standards</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT / INQUIRY ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title centered">GET IN TOUCH</h2>
+      <p class="section-subtitle centered">We'd love to hear about your project requirements</p>
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input type="text" placeholder="Your Name *" required />
+            <input type="email" placeholder="Email Address *" required />
+          </div>
+          <div class="form-row">
+            <input type="text" placeholder="Company Name" />
+            <input type="tel" placeholder="Phone Number" />
+          </div>
+          <select>
+            <option value="">Select Product Interest</option>
+            <option>Cabinet Handles</option>
+            <option>Door Lever Handles</option>
+            <option>Appliance Pulls</option>
+            <option>Knobs &amp; Hooks</option>
+            <option>Hinges &amp; Fittings</option>
+            <option>Custom / OEM Order</option>
+          </select>
+          <textarea rows="5" placeholder="Your Message / Project Details *" required></textarea>
+          <button type="submit" class="submit-btn">SEND INQUIRY <i class="fas fa-paper-plane"></i></button>
+        </form>
+        <div class="contact-sidebar">
+          <div class="contact-info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Visit Us</h4>
+              <p>Industrial Area, Phase II<br/>New Delhi, India 110020</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 11 2345 6789<br/>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email Us</h4>
+              <p>exports@apexhw.com<br/>info@apexhw.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="/" class="logo footer-logo">
+            <div class="logo-mark">
+              <span class="logo-letter">A</span>
+            </div>
+            <div class="logo-text-group">
+              <span class="logo-name">APEX HARDWARE</span>
+              <span class="logo-tagline">PREMIUM EXPORTS</span>
+            </div>
+          </a>
+        </div>
+        <div class="footer-nav">
+          <a href="/">Home</a>
+          <a href="/collections.html">Collections</a>
+          <a href="/about.html">About Us</a>
+          <a href="/capabilities.html">Capabilities</a>
+          <a href="/certificates.html">Certificates</a>
+          <a href="/contact.html">Contact Us</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Apex Hardware Co. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to Top"><i class="fas fa-chevron-up"></i></button>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
